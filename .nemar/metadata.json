@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multicenter iEEG dataset for classification of graphoelements and artifactual signals (MAYO)",
-  "description": "This dataset provides intracranial EEG (SEEG) clips from a multicenter collection, converted to BIDS from the segmented .mat archives released with Nejedly et al. 2020. It consists of independent 3 s single-channel clips sampled at 5000 Hz, annotated for graphoelements and artifactual signals. Per-clip events preserve the original label, anatomy, reviewer ID, seizure onset zone flag, and electrode type.",
-  "methods_description": "Independent 3 s single-channel iEEG clips from one subject and one SEEG contact were concatenated into each BIDS run at 5000 Hz. Events mark clip boundaries. Patient-specific electrode coordinates were not released, so electrodes.tsv lists contact names, material, and manufacturer with x/y/z as n/a. Runs are not time-contiguous recordings across clip boundaries.",
+  "description": "This dataset provides intracranial EEG (iEEG) clips from a multicenter cohort, labeled for classification of physiological and pathological graphoelements and artifactual signals. It is a BIDS conversion of the segmented .mat archives released with Nejedly et al. 2020. Each run concatenates independent 3 s single-channel clips sampled at 5000 Hz from one subject and one SEEG contact. Events preserve the original label, anatomy, reviewer, seizure onset zone flag, and electrode type.",
+  "methods_description": "Independent 3 s single-channel iEEG clips recorded at 5000 Hz from SEEG contacts were concatenated per subject and contact into BIDS runs (BrainVision format). Events mark clip boundaries and preserve original annotations including label, segment_id, anatomy, reviewer_id, SOZ flag, and electrode type. Patient-specific electrode coordinates were not released.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -31,6 +31,9 @@
   },
   "keywords": [
     {
+      "term": "iEEG"
+    },
+    {
       "term": "intracranial EEG"
     },
     {
@@ -42,13 +45,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "graphoelements"
-    },
-    {
       "term": "artifact classification"
     },
     {
-      "term": "seizure onset zone"
+      "term": "graphoelements"
+    },
+    {
+      "term": "machine learning"
     }
   ],
   "related_identifiers": [
@@ -87,8 +90,7 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "8da92574c7d2ae0e9d6c9464f575a31811513794cff96a5c8820ace1f8a4e339"
+  "source_hash": "e4743967cba09e6f41a3f67770e23296771a8eaff48f2683c4a9c4084dfced11"
 }
