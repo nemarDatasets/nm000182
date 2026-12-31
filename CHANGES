@@ -1,5 +1,5 @@
 1.0.5 - 2026-11-05
-  - Replaced the citation-style title with the descriptive title documented in README.md.
+  - Name set back to the title of version 1.0.0 (it had become a citation-style name).
 
 1.0.3 - 2026-10-14
   - CHANGES: release history completed. The 1.0.1 change replaced this file with a single 1.0.0 line, so the entries
